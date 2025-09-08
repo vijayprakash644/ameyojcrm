@@ -1,0 +1,19 @@
+order deny,allow
+allow from all
+#allow from 113.41.202.132
+#allow from 113.41.202.134
+#allow from 118.159.189.166
+#allow from 220.110.162.58
+#allow from 114.162.224.18
+#llow from 118.9.180.94
+#llow from 101.110.34.242
+#llow from 211.1.206.74
+#llow from 153.150.76.64
+
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteRule ^ index.php [L]
+</IfModule>
